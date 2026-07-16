@@ -1,160 +1,143 @@
-# Hi, I'm Osameh Zabihi-Zadeh 👋
+<div align="center">
 
-### Software Engineer | AI Engineer | System Designer
+# Osameh Zabihi-Zadeh
 
-I am a Software Engineer and AI Developer focused on building intelligent systems that solve real-world problems.
+### Software Engineer • AI Engineer • System Designer
 
-My work combines:
+Building intelligent systems that solve real-world problems.
 
-- Artificial Intelligence
-- Software Engineering
-- Data Analytics
-- Smart Infrastructure
-- Digital Transformation
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Software+Engineering;Artificial+Intelligence;Smart+Infrastructure;Digital+Transformation;Building+the+Future" />
 
-I enjoy transforming complex ideas into practical solutions and building products from concept to deployment.
+</div>
 
 ---
 
-## 🚀 Current Focus
+## About Me
 
-### Mehr Smart Grid Platform
+I'm a Software Engineer and AI Developer focused on creating intelligent systems, digital infrastructure, and AI-powered products.
 
-Building an AI-powered digital platform for modern energy infrastructure.
+My goal is simple:
 
-Core capabilities:
+> Transform complex ideas into real solutions.
 
-- Smart Energy Monitoring
+---
+
+## Current Mission
+
+### MEHR
+
+AI-Powered Smart Grid Platform
+
+Building the Digital Brain of Energy Networks
+
+Features:
+
 - Energy Loss Detection
 - Anomaly Detection
 - Predictive Analytics
 - Demand Forecasting
-- Grid Stability Management
-- Intelligent Decision Support Systems
-
-Vision:
-
-> Building the Digital Brain of Future Energy Networks.
+- Grid Stability Monitoring
+- Crisis Management Systems
+- Intelligent Decision Support
 
 ---
 
-## 🧠 Areas of Interest
+## Featured Projects
 
-- Artificial Intelligence
-- Machine Learning
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Mehr Smart Grid
+
+AI platform for modern electricity networks.
+
+- Smart Monitoring
+- Energy Analytics
+- Predictive Models
+- Infrastructure Intelligence
+
+</td>
+
+<td width="50%">
+
+### 🩺 Skin Cancer AI
+
+Computer Vision System
+
 - Deep Learning
-- Computer Vision
-- Predictive Analytics
-- Software Architecture
-- Smart Cities
-- Smart Grids
-- Energy Informatics
-- Digital Twins
-- Large Scale Distributed Systems
+- Medical Imaging
+- Early Detection
+- Decision Support
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔬 Selected Projects
+## Technology Stack
 
-### Mehr Smart Grid Intelligence Platform
+### Artificial Intelligence
 
-AI-driven platform designed to improve energy distribution efficiency through anomaly detection, predictive analytics, and operational intelligence.
-
-Technologies:
-
-- Python
-- Machine Learning
-- Data Analytics
-- React
-- TypeScript
-- PostgreSQL
-
----
-
-### Skin Cancer Detection Assistant
-
-Computer vision system for assisting early-stage skin lesion analysis using deep learning models.
-
-Technologies:
-
-- Python
-- TensorFlow
-- PyTorch
-- Computer Vision
-
----
-
-### AI & Software Freelance Projects
-
-Development of custom software solutions and intelligent systems across different industries.
-
-Focus Areas:
-
-- Automation
-- Data Analysis
-- AI Integration
-- Web Applications
-- Decision Support Systems
-
----
-
-## ⚙️ Tech Stack
-
-### Languages
-
-- Python
-- TypeScript
-- JavaScript
-- SQL
-
-### AI & Data
-
-- TensorFlow
-- PyTorch
-- Scikit-Learn
-- Pandas
-- NumPy
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ### Backend
 
-- FastAPI
-- Node.js
-- REST APIs
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### Frontend
 
-- React
-- Next.js
-- TailwindCSS
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
 
-### Databases
+### Database
 
-- PostgreSQL
-- MongoDB
-
-### DevOps & Tools
-
-- Git
-- GitHub
-- Docker
-- Linux
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
 
 ---
 
-## 🎯 Professional Goal
+## GitHub Analytics
 
-To design and build intelligent systems that create measurable impact in critical sectors such as energy, healthcare, and digital infrastructure.
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=OsamehCode&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OsamehCode&layout=compact&theme=tokyonight"/>
+
+</p>
 
 ---
 
-## 📫 Contact
+## Professional Interests
+
+- Artificial Intelligence
+- Smart Cities
+- Smart Grid Systems
+- Energy Informatics
+- Computer Vision
+- Predictive Analytics
+- Digital Twins
+- Software Architecture
+
+---
+
+## Vision
+
+Technology should not only be innovative.
+
+Technology should solve real problems.
+
+---
+
+### Contact
+
+GitHub: github.com/OsamehCode
 
 Email: your-email@example.com
 
-GitHub: https://github.com/OsamehCode
-
-LinkedIn: Your LinkedIn Profile
-
----
-
-> "Technology becomes valuable when it solves real problems."
+LinkedIn: your-linkedin-profile
