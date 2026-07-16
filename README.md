@@ -1,143 +1,154 @@
-<div align="center">
+# Hi, I'm Osameh Zabihi-Zadeh 👋
 
-# Osameh Zabihi-Zadeh
+### Software Engineer | AI Engineer | Intelligent Systems Developer
 
-### Software Engineer • AI Engineer • System Designer
+I am a Software Engineer and AI Developer focused on designing and building intelligent software systems that address real-world challenges.
 
-Building intelligent systems that solve real-world problems.
+My work spans across software engineering, artificial intelligence, data-driven decision systems, and digital infrastructure.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Software+Engineering;Artificial+Intelligence;Smart+Infrastructure;Digital+Transformation;Building+the+Future" />
-
-</div>
+I enjoy transforming ideas into functional products, rapidly developing prototypes, and designing scalable solutions for complex technical problems.
 
 ---
 
-## About Me
+## 🚀 Current Focus
 
-I'm a Software Engineer and AI Developer focused on creating intelligent systems, digital infrastructure, and AI-powered products.
+### Mehr Smart Grid Platform
 
-My goal is simple:
+An AI-powered platform designed to support modern energy management and intelligent power distribution.
 
-> Transform complex ideas into real solutions.
+Core Areas:
 
----
-
-## Current Mission
-
-### MEHR
-
-AI-Powered Smart Grid Platform
-
-Building the Digital Brain of Energy Networks
-
-Features:
-
-- Energy Loss Detection
+- Smart Energy Monitoring
+- Energy Loss & Theft Detection
 - Anomaly Detection
 - Predictive Analytics
 - Demand Forecasting
 - Grid Stability Monitoring
-- Crisis Management Systems
-- Intelligent Decision Support
+- Decision Support Systems
+
+Mission:
+
+> Applying Artificial Intelligence to improve the efficiency, reliability, and intelligence of future energy networks.
 
 ---
 
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### ⚡ Mehr Smart Grid
-
-AI platform for modern electricity networks.
-
-- Smart Monitoring
-- Energy Analytics
-- Predictive Models
-- Infrastructure Intelligence
-
-</td>
-
-<td width="50%">
-
-### 🩺 Skin Cancer AI
-
-Computer Vision System
-
-- Deep Learning
-- Medical Imaging
-- Early Detection
-- Decision Support
-
-</td>
-</tr>
-</table>
-
----
-
-## Technology Stack
-
-### Artificial Intelligence
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-### Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-
-### Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-
----
-
-## GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=OsamehCode&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OsamehCode&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-## Professional Interests
+## 🧠 Research & Technical Interests
 
 - Artificial Intelligence
-- Smart Cities
-- Smart Grid Systems
-- Energy Informatics
+- Machine Learning
+- Deep Learning
 - Computer Vision
 - Predictive Analytics
-- Digital Twins
 - Software Architecture
+- Smart Infrastructure
+- Smart Grid Technologies
+- Energy Informatics
+- Digital Transformation
+- Distributed Systems
 
 ---
 
-## Vision
+## 🔬 Featured Projects
 
-Technology should not only be innovative.
+### Mehr Smart Grid Intelligence Platform
 
-Technology should solve real problems.
+A data-driven platform for monitoring, analyzing, and improving energy distribution networks through AI-powered analytics and anomaly detection.
+
+**Technologies**
+
+- Python
+- Machine Learning
+- React
+- TypeScript
+- PostgreSQL
+- Data Analytics
 
 ---
 
-### Contact
+### Skin Cancer Detection Assistant
 
-GitHub: github.com/OsamehCode
+An AI-assisted computer vision system designed to support the early analysis of skin lesions using deep learning techniques.
 
-Email: your-email@example.com
+**Technologies**
 
-LinkedIn: your-linkedin-profile
+- Python
+- TensorFlow
+- PyTorch
+- Computer Vision
+
+---
+
+### Freelance Software & AI Projects
+
+Development of software solutions and intelligent systems for a variety of technical and business use cases.
+
+**Focus Areas**
+
+- Process Automation
+- Data Analysis
+- AI Integration
+- Web Applications
+- Intelligent Decision Systems
+
+---
+
+## ⚙️ Technical Skills
+
+### Programming
+
+- Python
+- TypeScript
+- JavaScript
+- SQL
+
+### AI & Data Science
+
+- TensorFlow
+- PyTorch
+- Scikit-Learn
+- Pandas
+- NumPy
+
+### Backend Development
+
+- FastAPI
+- Node.js
+- REST APIs
+
+### Frontend Development
+
+- React
+- Next.js
+- TailwindCSS
+
+### Databases
+
+- PostgreSQL
+- MongoDB
+
+### Tools & Infrastructure
+
+- Git
+- GitHub
+- Docker
+- Linux
+
+---
+
+## 🎯 Professional Objective
+
+To contribute to the development of intelligent systems that create measurable impact in critical domains such as energy, healthcare, and digital infrastructure.
+
+---
+
+## 📫 Contact
+
+GitHub: https://github.com/OsamehCode
+
+Email: osamehdev@gmail.com
+
+
+
+---
+
+> "Great technology is not defined by complexity, but by the problems it solves."
