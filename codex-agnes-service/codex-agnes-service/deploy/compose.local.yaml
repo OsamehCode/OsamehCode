@@ -1,0 +1,115 @@
+services:
+  postgres:
+    image: postgres:16.15-alpine
+    restart: unless-stopped
+    network_mode: host
+    command: ["postgres", "-c", "listen_addresses=127.0.0.1"]
+    environment:
+      POSTGRES_DB: litellm
+      POSTGRES_USER: litellm
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U litellm -d litellm -h 127.0.0.1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  agnes-shim:
+    build: ../agnes-shim
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      AGNES_UPSTREAM_BASE_URL: ${AGNES_UPSTREAM_BASE_URL:-https://apihub.agnes-ai.com/v1}
+      AGNES_UPSTREAM_API_KEY: ${AGNES_UPSTREAM_API_KEY:?set AGNES_UPSTREAM_API_KEY}
+      SHIM_PORT: "4001"
+      SHIM_DEFAULT_MAX_TOKENS: "16384"
+      SHIM_UPSTREAM_TIMEOUT: "420"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:4001/healthz', timeout=3)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  codex-bridge:
+    build: ../codex-bridge
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      UPSTREAM_BASE_URL: https://inference.poolside.ai/v1
+      UPSTREAM_API_KEY: ${POOLSIDE_API_KEY:?set POOLSIDE_API_KEY}
+      BRIDGE_PORT: "4010"
+      MODEL_NAME: laguna-s-2.1
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:4010/healthz', timeout=3)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  litellm:
+    image: ghcr.io/berriai/litellm-non_root:v1.100.1
+    restart: unless-stopped
+    network_mode: host
+    command: ["--config", "/app/config.yaml", "--port", "4000", "--num_workers", "1"]
+    environment:
+      AGNES_UPSTREAM_BASE_URL: http://127.0.0.1:4001/v1
+      AGNES_UPSTREAM_API_KEY: shim-does-not-need-a-real-key
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set LITELLM_MASTER_KEY}
+      POOLSIDE_API_KEY: ${POOLSIDE_API_KEY:?set POOLSIDE_API_KEY}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:?set OPENROUTER_API_KEY}
+      DATABASE_URL: postgresql://litellm:${POSTGRES_PASSWORD}@127.0.0.1:5432/litellm
+      STORE_MODEL_IN_DB: "False"
+    volumes:
+      - ./litellm-config.yaml:/app/config.yaml:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      agnes-shim:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:4000/health/liveliness', timeout=3)\""]
+      interval: 15s
+      timeout: 5s
+      retries: 12
+
+  open-webui:
+    build: ../vision-vanguard
+    image: vision-vanguard:latest
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      PORT: "8080"
+      # Connect the UI to our LiteLLM gateway (OpenAI-compatible).
+      OPENAI_API_BASE_URL: http://127.0.0.1:4000/v1
+      OPENAI_API_KEY: ${OPENWEBUI_API_KEY:?set OPENWEBUI_API_KEY}
+      # Branding: "Vision Vanguard"
+      WEBUI_NAME: Vision Vanguard
+      # Default model = laguna-s-2.1 (fast, streams natively, tool-calling); users can switch to any model in the selector
+      DEFAULT_MODELS: laguna-s-2.1
+      ENABLE_OLLAMA_API: "false"
+      # Turn off sign-up gating for local single-user use; first account created becomes admin.
+      WEBUI_AUTH: "true"
+      ENABLE_SIGNUP: "true"
+      GLOBAL_LOG_LEVEL: DEBUG
+      # artifact download server (port 8081) — token for /download links
+      VV_DOWNLOAD_TOKEN: ${VV_DOWNLOAD_TOKEN:-vvdl-change-me}
+      VV_PUBLIC_URL: ${VV_PUBLIC_URL:-}
+    volumes:
+      - open-webui-data:/app/backend/data
+      # Codex-level power: agents work directly on the real repo files
+      - /workspaces/OsamehCode:/workspaces/OsamehCode
+      # FULL SYSTEM ACCESS: the whole Codespace filesystem (workspaces, usr, etc.)
+      # and Docker control (manage containers/images from chat tools).
+      - /:/host:rw
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: ["/bin/bash", "-lc", "python3 /app/backend/download_server.py & exec /app/backend/start.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1:8080/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  postgres-data:
+  open-webui-data:

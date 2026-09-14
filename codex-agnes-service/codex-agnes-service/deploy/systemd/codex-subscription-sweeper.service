@@ -1,0 +1,14 @@
+[Unit]
+Description=Suspend expired Codex subscriptions
+After=network-online.target codex-gateway.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/tenantctl sweep
+User=root
+Group=root
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=false
+ProtectHome=false
+UMask=0077

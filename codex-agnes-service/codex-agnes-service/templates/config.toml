@@ -1,0 +1,15 @@
+model = "agnes-2.5-flash"
+model_provider = "agnes-provider"
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+model_context_window = 524288
+
+[model_providers.agnes-provider]
+name = "Agnes Provider"
+base_url = "https://codex-api.example.com/v1"
+env_key = "AGNES_API_KEY"
+wire_api = "responses"
+
+[shell_environment_policy]
+inherit = "core"
+exclude = ["AGNES_API_KEY", "LITELLM_MASTER_KEY", "AGNES_UPSTREAM_API_KEY"]

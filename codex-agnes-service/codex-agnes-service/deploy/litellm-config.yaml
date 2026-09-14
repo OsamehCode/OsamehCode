@@ -1,0 +1,64 @@
+model_list:
+  # --- Poolside Laguna (direct, free tier, native streaming + tools) ---
+  - model_name: laguna-s-2.1
+    litellm_params:
+      model: openai/poolside/laguna-s-2.1
+      api_base: https://inference.poolside.ai/v1
+      api_key: os.environ/POOLSIDE_API_KEY
+      timeout: 180
+      stream_timeout: 180
+      max_retries: 2
+      drop_params: true
+    model_info:
+      mode: chat
+      supports_function_calling: true
+      supports_parallel_function_calling: true
+
+  - model_name: laguna-xs-2.1
+    litellm_params:
+      model: openai/poolside/laguna-xs-2.1
+      api_base: https://inference.poolside.ai/v1
+      api_key: os.environ/POOLSIDE_API_KEY
+      timeout: 120
+      stream_timeout: 120
+      max_retries: 2
+      drop_params: true
+    model_info:
+      mode: chat
+      supports_function_calling: true
+      supports_parallel_function_calling: true
+
+  # --- Agnes (via buffering shim: upstream cannot stream) ---
+  - model_name: agnes-2.5-flash
+    litellm_params:
+      model: openai/agnes-2.5-flash
+      api_base: os.environ/AGNES_UPSTREAM_BASE_URL
+      api_key: os.environ/AGNES_UPSTREAM_API_KEY
+      use_chat_completions_api: true
+      timeout: 420
+      stream_timeout: 420
+      max_retries: 2
+      drop_params: true
+    model_info:
+      mode: chat
+      supports_function_calling: true
+      supports_parallel_function_calling: true
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: os.environ/DATABASE_URL
+  store_model_in_db: false
+  disable_spend_logs: false
+
+router_settings:
+  num_retries: 2
+  retry_after: 1
+  allowed_fails: 2
+  cooldown_time: 30
+
+litellm_settings:
+  set_verbose: false
+  json_logs: true
+  turn_off_message_logging: true
+  request_timeout: 600
+  drop_params: true
